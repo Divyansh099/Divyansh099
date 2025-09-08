@@ -1,5 +1,7 @@
+<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTlnOWVuam1qYzhqMzh4anIwM2p4Z24waGtrZjY5enpvOWV4Z2p1NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jTNG3RF6EwbkpD4LZx/giphy.gif" alt="Funny GIF" width="1800" height="1300">
+
 <h1 align="center">Hi 👋, I'm Divyansh Verma</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate Frontend Developer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=divyansh099&label=Profile%20views&color=0e75b6&style=flat" alt="divyansh099" /> </p>
 
@@ -8,8 +10,8 @@
 - 📫 How to reach me **divyansh3386@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/https://www.instagram.com/divyansh_verma13/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/divyansh_verma13/" height="30" width="40" /></a>
+<p align="left"><a href="https://www.instagram.com/divyansh_verma13">Instagram</a><br>
+<a href="https://www.linkedin.com/in/divyansh-verma-5a5635290">LinkedIn</a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
